@@ -1,0 +1,13 @@
+{
+  "name": "build-structured-api",
+  "version": "1.0.0",
+  "description": "A structured API project with validation and error handling",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.4",
+    "joi": "^17.9.2"
+  }
+}
